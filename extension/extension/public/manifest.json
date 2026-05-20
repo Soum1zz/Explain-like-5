@@ -1,0 +1,36 @@
+{
+    "manifest_version": 3,
+    "name": "Explain like 5",
+    "description": "Explain the text like I'm 5 y/o",
+    "version": "1.0.0",
+
+    "permissions": [
+        "contextMenus",
+        "activeTab",
+        "storage",
+        "scripting"
+    ],
+
+    "host_permissions":[
+        "http://*"
+    ],
+    "background":{
+        "service_worker": "background.js"
+    },
+    "action":{
+        "default_popup": "index.html",
+        "default_title": "Explain like 5"
+    },
+
+    "content_scipts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"],
+            "css": ["content.css"]
+        }
+    ],
+
+    "icons": {
+        
+    }
+}
